@@ -112,17 +112,6 @@ html {
   position: relative;
 }
 
-/* / */
-.Ctnn-form {
-  container-name: form;
-}
-/* \ */
-
-/* / */
-.Ctnt-is {
-  container-type: inline-size;
-}
-/* \ */
 .P2u {
   padding: 0.5rem;
 }
@@ -492,6 +481,14 @@ html {
   }
 }
 /* / */
+.Ctnn-form {
+  container-name: form;
+}
+
+.Ctnt-is {
+  container-type: inline-size;
+}
+
 @container form (min-width: 400px) {
   .\@c\:form\:w\>\=400_P2u\;3u {
     padding: 0.5rem 0.75rem;

@@ -474,11 +474,6 @@ html {
     font-size: 1rem;
   }
 }
-@media (min-width: 768px) and (max-width: 991px) {
-  .md\:lg_Fns3\.5u {
-    font-size: 0.875rem;
-  }
-}
 @media (max-height: 768px) {
   .\@\:h\<\=gMd_H100vh {
     height: 100vh;
@@ -500,12 +495,7 @@ html {
   }
 }
 @media (hover) {
-  .\@\:hv_Bgc-\$secondary900_h:hover {
-    background-color: var(--ml-secondary900);
-  }
-}
-@media (hover: none) {
-  .\@\:hv-n_Bgc-\$secondary900_a:active {
+  .\@\:hv_Bgc-\$secondary900_h\,a:hover, .\@\:hv_Bgc-\$secondary900_h\,a:active {
     background-color: var(--ml-secondary900);
   }
 }
@@ -515,12 +505,7 @@ html {
   }
 }
 @media (hover) {
-  .\@\:hv_Bgc-\$secondary850_h:hover {
-    background-color: var(--ml-secondary850);
-  }
-}
-@media (hover: none) {
-  .\@\:hv-n_Bgc-\$secondary850_a:active {
+  .\@\:hv_Bgc-\$secondary850_h\,a:hover, .\@\:hv_Bgc-\$secondary850_h\,a:active {
     background-color: var(--ml-secondary850);
   }
 }
@@ -530,12 +515,7 @@ html {
   }
 }
 @media (hover) {
-  .\@\:hv_Bgc-\$secondary300_h:hover {
-    background-color: var(--ml-secondary300);
-  }
-}
-@media (hover: none) {
-  .\@\:hv-n_Bgc-\$secondary300_a:active {
+  .\@\:hv_Bgc-\$secondary300_h\,a:hover, .\@\:hv_Bgc-\$secondary300_h\,a:active {
     background-color: var(--ml-secondary300);
   }
 }
@@ -555,9 +535,9 @@ html {
   }
 }
 /* / */
-@supports (not (field-sizing: content)) {
-  .\@s\:\!fils_H12u {
-    height: 3rem;
+@media (min-width: 768px) and (max-width: 991px) {
+  .md\:lg_Fns3\.5u {
+    font-size: 0.875rem;
   }
 }
 /* \ */

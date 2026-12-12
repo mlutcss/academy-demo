@@ -465,19 +465,6 @@ html {
     padding: 0.5rem 0.75rem;
   }
 }
-/* / */
-@media (hover) {
-  .\@\:hv_Bgc-\$secondary900_h:hover {
-    background-color: var(--ml-secondary900);
-  }
-}
-
-@media (hover: none) {
-  .\@\:hv-n_Bgc-\$secondary900_a:active {
-    background-color: var(--ml-secondary900);
-  }
-}
-/* \ */
 @container form (max-width: 539px) {
   .\@c\:form\:w\<540_P0\;3u {
     padding: 0px 0.75rem;
@@ -485,47 +472,35 @@ html {
 }
 /* / */
 @media (hover) {
-  .\@\:hv_Bgc-\$secondary850_h:hover {
+  .\@\:hv_Bgc-\$secondary900_h\,a:hover, .\@\:hv_Bgc-\$secondary900_h\,a:active {
+    background-color: var(--ml-secondary900);
+  }
+}
+@media (hover) {
+  .\@\:hv_Bgc-\$secondary850_h\,a:hover, .\@\:hv_Bgc-\$secondary850_h\,a:active {
     background-color: var(--ml-secondary850);
   }
 }
-
-@media (hover: none) {
-  .\@\:hv-n_Bgc-\$secondary850_a:active {
-    background-color: var(--ml-secondary850);
-  }
-}
-
 @media (hover) {
   .\@\:hv_Bgc-\$secondary200_h\,fw:hover, .\@\:hv_Bgc-\$secondary200_h\,fw:focus-within {
     background-color: var(--ml-secondary200);
   }
 }
-
 @media (hover) {
-  .\@\:hv_Bgc-\$secondary300_h:hover {
+  .\@\:hv_Bgc-\$secondary300_h\,a:hover, .\@\:hv_Bgc-\$secondary300_h\,a:active {
     background-color: var(--ml-secondary300);
   }
 }
-
-@media (hover: none) {
-  .\@\:hv-n_Bgc-\$secondary300_a:active {
-    background-color: var(--ml-secondary300);
-  }
-}
-
 @media (hover) {
   .\@\:hv_O0 {
     opacity: 0;
   }
 }
-
 @media (hover) {
   .-Ctx-wallpaper:hover .\@\:hv_\^wallpaper\:h\:_O1 {
     opacity: 1;
   }
 }
-
 @media (hover) {
   .\@\:hv_O1_h:hover {
     opacity: 1;

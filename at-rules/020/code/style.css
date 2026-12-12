@@ -87,11 +87,6 @@ html {
   height: 42.5rem;
 }
 
-/* / */
-.Mxw-gSm {
-  max-width: 520px;
-}
-/* \ */
 .-Sz100p {
   width: 100%;
   height: 100%;
@@ -207,11 +202,6 @@ html {
   font-weight: 700;
 }
 
-/* / */
-.Fns4\.5u {
-  font-size: 1.125rem;
-}
-/* \ */
 .P0\.5u\;0 {
   padding: 0.125rem 0px;
 }
@@ -252,17 +242,6 @@ html {
   padding: 0px;
 }
 
-/* / */
-.H35u {
-  height: 8.75rem;
-}
-/* \ */
-
-/* / */
-.Mb15u {
-  margin-bottom: 3.75rem;
-}
-/* \ */
 .P0\;1 {
   padding: 0px 1px;
 }
@@ -319,17 +298,6 @@ html {
   border: 2px solid black;
 }
 
-/* / */
-.H25u {
-  height: 6.25rem;
-}
-/* \ */
-
-/* / */
-.T23u {
-  top: 5.75rem;
-}
-/* \ */
 .L5u {
   left: 1.25rem;
 }
@@ -430,8 +398,31 @@ html {
 .Rs-n {
   resize: none;
 }
-
 /* / */
+.Mxw-gSm {
+  max-width: 520px;
+}
+
+.Fns4\.5u {
+  font-size: 1.125rem;
+}
+
+.H35u {
+  height: 8.75rem;
+}
+
+.Mb15u {
+  margin-bottom: 3.75rem;
+}
+
+.H25u {
+  height: 6.25rem;
+}
+
+.T23u {
+  top: 5.75rem;
+}
+
 @media (min-width: 520px) {
   .sm_Mxh90vh {
     max-height: 90vh;

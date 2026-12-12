@@ -313,15 +313,7 @@ html {
 .O1_fw:focus-within {
   opacity: 1;
 }
-/* / */
-.Mb6u_\>\* > * {
-  margin-bottom: 1.5rem;
-}
 
-.P0\;2u_\>\* > * {
-  padding: 0px 0.5rem;
-}
-/* \ */
 .-Ts_\:input\,\:textarea input, .-Ts_\:input\,\:textarea textarea {
   transition-duration: 0.3s;
   transition-property: background-color, border-color, color, fill, stroke, backdrop-filter, box-shadow, filter, opacity, transform;
@@ -387,11 +379,6 @@ html {
   color: var(--ml-accent900);
 }
 
-/* / */
-.Fils {
-  field-sizing: content;
-}
-/* \ */
 .Txw-w {
   text-wrap: wrap;
 }
@@ -420,28 +407,7 @@ html {
     border-bottom-left-radius: 0.75rem;
   }
 }
-@media (min-width: 520px) {
-/* / */
-.sm_P0\;3u_\>\* > * {
-    padding: 0px 0.75rem;
-  }
-/* \ */
-}
-/* / */
-@media (max-width: 767px) {
-  .\<md_Fns3u {
-    font-size: 0.75rem;
-  }
-}
-/* \ */
 
-/* / */
-@media (max-width: 767px) {
-  .\<md_Fns4u {
-    font-size: 1rem;
-  }
-}
-/* \ */
 @media (min-width: 768px) {
   .md_M-a {
     margin: auto;
@@ -472,26 +438,6 @@ html {
     top: 8.75rem;
   }
 }
-@media (min-width: 768px) {
-/* / */
-.md_P0\;5u_\>\* > * {
-    padding: 0px 1.25rem;
-  }
-/* \ */
-}
-/* / */
-@media (min-width: 992px) {
-  .lg_Fns4u {
-    font-size: 1rem;
-  }
-}
-
-@media (min-width: 768px) and (max-width: 991px) {
-  .md\:lg_Fns3\.5u {
-    font-size: 0.875rem;
-  }
-}
-/* \ */
 @media (max-height: 768px) {
   .\@\:h\<\=gMd_H100vh {
     height: 100vh;
@@ -513,12 +459,7 @@ html {
   }
 }
 @media (hover) {
-  .\@\:hv_Bgc-\$secondary900_h:hover {
-    background-color: var(--ml-secondary900);
-  }
-}
-@media (hover: none) {
-  .\@\:hv-n_Bgc-\$secondary900_a:active {
+  .\@\:hv_Bgc-\$secondary900_h\,a:hover, .\@\:hv_Bgc-\$secondary900_h\,a:active {
     background-color: var(--ml-secondary900);
   }
 }
@@ -528,12 +469,7 @@ html {
   }
 }
 @media (hover) {
-  .\@\:hv_Bgc-\$secondary850_h:hover {
-    background-color: var(--ml-secondary850);
-  }
-}
-@media (hover: none) {
-  .\@\:hv-n_Bgc-\$secondary850_a:active {
+  .\@\:hv_Bgc-\$secondary850_h\,a:hover, .\@\:hv_Bgc-\$secondary850_h\,a:active {
     background-color: var(--ml-secondary850);
   }
 }
@@ -543,12 +479,7 @@ html {
   }
 }
 @media (hover) {
-  .\@\:hv_Bgc-\$secondary300_h:hover {
-    background-color: var(--ml-secondary300);
-  }
-}
-@media (hover: none) {
-  .\@\:hv-n_Bgc-\$secondary300_a:active {
+  .\@\:hv_Bgc-\$secondary300_h\,a:hover, .\@\:hv_Bgc-\$secondary300_h\,a:active {
     background-color: var(--ml-secondary300);
   }
 }
@@ -567,3 +498,43 @@ html {
     opacity: 1;
   }
 }
+
+/* / */
+.Mb6u_\>\* > * {
+  margin-bottom: 1.5rem;
+}
+
+.P0\;2u_\>\* > * {
+  padding: 0px 0.5rem;
+}
+
+.Fils {
+  field-sizing: content;
+}
+
+@media (min-width: 520px) {
+  .sm_P0\;3u_\>\* > * {
+    padding: 0px 0.75rem;
+  }
+}
+@media (max-width: 767px) {
+  .\<md_Fns3u {
+    font-size: 0.75rem;
+  }
+}
+@media (max-width: 767px) {
+  .\<md_Fns4u {
+    font-size: 1rem;
+  }
+}
+@media (min-width: 768px) {
+  .md_P0\;5u_\>\* > * {
+    padding: 0px 1.25rem;
+  }
+}
+@media (min-width: 992px) {
+  .lg_Fns4u {
+    font-size: 1rem;
+  }
+}
+/* \ */
