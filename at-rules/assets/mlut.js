@@ -23,21 +23,28 @@ html {
 `;
 
 function debounce(fn, timeout) {
-		let timer;
+	let timer;
 
-		return (...args) => {
-				clearTimeout(timer);
-				timer = setTimeout(fn, timeout, ...args);
-		};
+	return (...args) => {
+		clearTimeout(timer);
+		timer = setTimeout(fn, timeout, ...args);
+	};
+}
+
+function replaceHtmlChars(str) {
+	return str
+		.replaceAll('&amp;', '&')
+		.replaceAll('&lt;', '<')
+		.replaceAll('&gt;', '>');
 }
 
 async function generateCss(content) {
-		const headElm = document.head;
-		const styleElm = headElm.querySelector('style') ?? document.createElement('style');
+	const headElm = document.head;
+	const styleElm = headElm.querySelector('style') ?? document.createElement('style');
 
-		jitEngine.putContent('index.html', content);
-		styleElm.innerHTML = await jitEngine.generateCss();
-		headElm.appendChild(styleElm);
+	jitEngine.putContent('index.html', replaceHtmlChars(content));
+	styleElm.innerHTML = await jitEngine.generateCss();
+	headElm.appendChild(styleElm);
 }
 
 await jitEngine.init(['style.scss', sassConfig]);
@@ -46,12 +53,12 @@ let prevBodyContent = document.body.outerHTML;
 const debouncedGenerateCss = debounce(generateCss, 300);
 
 setInterval(() => {
-		const bodyContent = document.body.outerHTML;
+	const bodyContent = document.body.outerHTML;
 
-		if (prevBodyContent === bodyContent) {
-				return;
-		}
+	if (prevBodyContent === bodyContent) {
+		return;
+	}
 
-		prevBodyContent = bodyContent;
-		debouncedGenerateCss(bodyContent);
+	prevBodyContent = bodyContent;
+	debouncedGenerateCss(bodyContent);
 }, 300);
