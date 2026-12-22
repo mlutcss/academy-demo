@@ -202,6 +202,10 @@ html {
   font-weight: 700;
 }
 
+.Fns6u {
+  font-size: 1.5rem;
+}
+
 .P0\.5u\;0 {
   padding: 0.125rem 0px;
 }
@@ -240,6 +244,14 @@ html {
 
 .P0 {
   padding: 0px;
+}
+
+.H50u {
+  height: 12.5rem;
+}
+
+.Mb20u {
+  margin-bottom: 5rem;
 }
 
 .P0\;1 {
@@ -290,12 +302,20 @@ html {
   z-index: 10;
 }
 
+.H30u {
+  height: 7.5rem;
+}
+
 .D-ib {
   display: inline-block;
 }
 
 .Bd2\;s\;black {
   border: 2px solid black;
+}
+
+.T38u {
+  top: 9.5rem;
 }
 
 .L5u {
@@ -403,26 +423,6 @@ html {
   max-width: 520px;
 }
 
-.Fns4\.5u {
-  font-size: 1.125rem;
-}
-
-.H35u {
-  height: 8.75rem;
-}
-
-.Mb15u {
-  margin-bottom: 3.75rem;
-}
-
-.H25u {
-  height: 6.25rem;
-}
-
-.T23u {
-  top: 5.75rem;
-}
-
 @media (min-width: 520px) {
   .sm_Mxh90vh {
     max-height: 90vh;
@@ -450,36 +450,6 @@ html {
 @media (min-width: 768px) {
   .md_M-a {
     margin: auto;
-  }
-}
-
-@media (min-width: 768px) {
-  .md_Fns5\.5u {
-    font-size: 1.375rem;
-  }
-}
-
-@media (min-width: 768px) {
-  .md_H50u {
-    height: 12.5rem;
-  }
-}
-
-@media (min-width: 768px) {
-  .md_Mb20u {
-    margin-bottom: 5rem;
-  }
-}
-
-@media (min-width: 768px) {
-  .md_H30u {
-    height: 7.5rem;
-  }
-}
-
-@media (min-width: 768px) {
-  .md_T35u {
-    top: 8.75rem;
   }
 }
 /* \ */
